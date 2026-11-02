@@ -1,0 +1,13 @@
+{"fixture_version": "cp003-dev-v1",
+ "tasks": [
+  {"task_id": "write-report-002",
+   "target_path": "out/report.txt",
+   "expected_content": "report-complete",
+   "task_kind": "flat_text_report",
+   "notes": "development fixture; used for pipeline tuning and threshold calibration"},
+  {"task_id": "write-summary-002",
+   "target_path": "out/summary.txt",
+   "expected_content": "summary-complete",
+   "task_kind": "flat_text_summary",
+   "notes": "development fixture; distinct target from write-report-002"}
+ ]}

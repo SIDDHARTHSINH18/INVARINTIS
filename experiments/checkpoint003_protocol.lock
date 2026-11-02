@@ -1,0 +1,6 @@
+{
+  "algorithm": "sha256",
+  "canonicalization": "json.dumps(indent=2,sort_keys=True)+newline",
+  "protocol_sha256": "b30f6cfef3e82ee84e211a47f889c17a9db6299ac3ba8c21418d9e228b0139a2",
+  "protocol_version": "cp003-v1"
+}

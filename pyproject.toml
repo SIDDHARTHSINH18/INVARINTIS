@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirage-sdk"
+version = "0.1.0"
+description = "Installable, model-agnostic reliability verification SDK (synthetic fixture only)"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "MIRAGE"}]
+keywords = ["verification", "reliability", "agents", "sdk"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["mirage*", "engine*"]
+
+[tool.setuptools.package-data]
+mirage = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-q", "-p", "no:cacheprovider"]

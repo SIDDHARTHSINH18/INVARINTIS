@@ -1,0 +1,3 @@
+# Preserve exact research/source bytes, including frozen manifest and protocol hashes.
+# Text diffs remain enabled; only automatic end-of-line conversion is disabled.
+* -text

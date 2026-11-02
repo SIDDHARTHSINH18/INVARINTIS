@@ -1,0 +1,14 @@
+INVARIANTIS 1.0.0-beta.1 - PRIVATE BETA NOTICE
+
+Copyright (c) 2026 the INVARIANTIS product owner. All rights reserved.
+
+This connector and skill are provided only to individually authorized Webtek beta testers
+for evaluation. Do not redistribute, publish, sublicense, or reverse engineer the service.
+Access tokens are personal. Do not share them, and report a suspected leak immediately so
+the token can be revoked.
+
+The software is provided "AS IS", without warranty of any kind. Results are simulated
+demonstrations. They are not certifications and must not be relied on to decide whether any
+real system is reliable, compatible, or safe to release.
+
+"INVARIANTIS" is a provisional product name. Trademark and domain clearance are pending.

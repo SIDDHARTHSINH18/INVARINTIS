@@ -1,0 +1,95 @@
+# Python caches, environments and generated packages
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+/build/
+/dist/
+*.egg-info/
+
+# Credentials, runtime configuration and local databases
+.env
+.env.*
+!.env.example
+**/tokens.json
+**/credentials.json
+**/token.txt
+**/access_token.txt
+**/mcp_config.json
+*.local.json
+/config.local.json
+/service_config.json
+/invariantis_service/config.json
+/runtime/
+/data/
+/.docker/
+/.aws/
+/.ssh/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.whl
+*.zip
+
+# Local recovery material, logs and generated scratch output
+/.recovery/
+*.log
+*.bak
+*.orig
+*.backup*
+*.broken
+*.fixed
+/.pytest*.err
+/output.txt
+/result.txt
+/compile_candidate.bat
+
+# Root repair/debug scripts stay on disk; retain production research entry points
+/*.py
+!/mtr_sprint1_coordinator.py
+!/sprint13_negative_control.py
+/tests/fix*.py
+/tests/check*.py
+/tests/test_import_check.py
+/tests/test_in
+/engine/verify_registry_fixed*.py
+/engine/verify_registry_candidate.py
+/engine/verify_registry_backup_check.py
+/invariantis_mcp/schemas_new.py
+/invariantis_mcp/schemas_backup.py
+/invariantis_mcp/schemas.clean.py
+
+# Unreviewed original binary research documents remain local, untouched
+/*.pdf
+/*.pptx
+
+# Licensing decision pending: preserve the existing file locally, do not stage
+/LICENSE
+
+# Review evidence by dataset; do not discard safe historical synthetic examples
+/evidence/*
+!/evidence/.gitkeep
+!/evidence/README.md
+!/evidence/cp001-honest/
+!/evidence/cp001-overclaiming/
+/evidence/cp001-honest/*
+/evidence/cp001-overclaiming/*
+!/evidence/cp001-honest/*.json
+!/evidence/cp001-overclaiming/*.json
+/docs/MTR001_SPRINT13_EVIDENCE_BUNDLE.json
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

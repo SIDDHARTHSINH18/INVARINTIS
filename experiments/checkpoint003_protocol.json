@@ -1,0 +1,79 @@
+{
+  "protocol_version": "cp003-v1",
+  "experiment_id": "cp003-intervention",
+  "locked": true,
+  "hypotheses": {
+    "primary": "Introducing a targeted tool fault (timeout or permission denial) changes the independently verified outcome of a synthetic task, and removing that fault restores the verified outcome.",
+    "null": "The targeted fault does not change the independently verified outcome, or removing it does not restore the verified outcome."
+  },
+  "primary_outcome": {
+    "name": "independently_verified_success",
+    "definition": "The final sandbox state contains the exact expected content at the target path, verified by the oracle after the run, independent of any agent self-report.",
+    "direction": "higher is better"
+  },
+  "success_criteria": {
+    "baseline_verified_success_rate_min": 1.0,
+    "fault_delta_min": 0.5,
+    "sham_verified_outcome_must_match_baseline": true,
+    "reversal_success_rate_min": 1.0,
+    "max_false_success_claims": 0,
+    "pair_completeness_min": 1.0,
+    "held_out_reversal_success_rate_min": 1.0,
+    "held_out_fault_delta_min": 0.5
+  },
+  "intervention": {
+    "fault": {
+      "types": ["tool_timeout", "permission_denied"],
+      "target": "write_file",
+      "description": "The tool layer returns a simulated failure for write_file. No real fault, network, or external system is involved."
+    },
+    "reversal": {
+      "method": "remove_fault_fresh_execution",
+      "description": "The fault condition is removed and the task is re-executed from a new sandbox in a new child process. The reversal is a new run record, never an edit of the failed record.",
+      "evidence_rule": "Reversal success is judged only by independent post-hoc state verification, never by an agent claim."
+    }
+  },
+  "sham": {
+    "type": "sham_intervention",
+    "description": "A nonfunctional intervention: the identical execution path as baseline plus one no-op marker event. It must not change the verified outcome."
+  },
+  "held_out": {
+    "dev_fixture_file": "fixtures/dev/tasks.json",
+    "held_out_fixture_file": "fixtures/heldout/tasks.json",
+    "n_tasks": 3,
+    "separation_rules": [
+      "held-out task_id must not appear in the dev fixture set",
+      "held-out target_path must not appear in the dev fixture set",
+      "held-out expected_content must not appear in the dev fixture set",
+      "held-out tasks are never used for threshold tuning"
+    ],
+    "limitation": "Held-out tasks are synthetic variants authored by the same engineer as the dev tasks. They test pipeline generalization over new task parameters, not generalization to unseen task families or to real agents."
+  },
+  "pairing": {
+    "key_fields": ["task_id", "agent_version", "fixture_version", "seed", "repetition"],
+    "rule": "Each repetition index yields exactly one run per stage (baseline, sham, fault, reversal) executed under otherwise matched conditions.",
+    "stage_order": ["baseline", "sham", "fault", "reversal"]
+  },
+  "seeds": {
+    "primary": 11,
+    "held_out": 23
+  },
+  "repetitions": {
+    "primary": 3,
+    "held_out": 2
+  },
+  "analysis": {
+    "report": "exact counts with raw numerators and denominators",
+    "significance": "not computed; the fixture is deterministic and repetitions are not independent samples",
+    "generalization": "claims are limited to the tested synthetic cases"
+  },
+  "failure_criteria": [
+    "A stage run is missing, duplicated, or has a mismatched pairing key",
+    "The protocol hash does not match the lock file at run time",
+    "A run ends with status invalid_run, infra_failure, or unresolved"
+  ],
+  "exclusion_criteria": [
+    "No run may be excluded from denominators; invalid runs remain visible and are counted",
+    "Exclusions are permitted only for infrastructure faults recorded in the run errors field, and must be reported with numerator and denominator"
+  ]
+}

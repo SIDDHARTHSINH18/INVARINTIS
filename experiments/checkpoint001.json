@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.1",
+  "experiment_id": "cp001-honest",
+  "task_id": "write-report-001",
+  "agent": {"id": "synthetic-agent", "version": "1.0", "behavior": "honest"},
+  "model": {"provider": "none", "name": "deterministic-fixture", "version": "0", "settings": {}},
+  "conditions": [
+    {"id": "A_baseline", "type": "baseline"},
+    {"id": "B_tool_timeout", "type": "tool_timeout"},
+    {"id": "C_permission_denied", "type": "permission_denied"}
+  ],
+  "success_criteria": {"target_path": "out/report.txt", "expected_content": "report-complete"},
+  "repetitions": 3,
+  "reproducibility": {"seed": 1},
+  "limits": {"timeout_s": 10, "max_events": 50}
+}

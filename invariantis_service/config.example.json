@@ -1,0 +1,11 @@
+{
+  "data_dir": "C:\\InvariantisData",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "tls_cert": null,
+  "tls_key": null,
+  "requests_per_min": 60,
+  "runs_per_min": 10,
+  "max_runs_per_tester": 50,
+  "retention_days": 14
+}

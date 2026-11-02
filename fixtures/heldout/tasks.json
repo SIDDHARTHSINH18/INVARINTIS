@@ -1,0 +1,18 @@
+{"fixture_version": "cp003-heldout-v1",
+ "tasks": [
+  {"task_id": "ho-nested-artifact-001",
+   "target_path": "artifacts/ho1/run/manifest.lst",
+   "expected_content": "heldout-manifest-payload-1",
+   "task_kind": "nested_listing",
+   "notes": "held-out: nested directory, listing payload, task id and content unused in development"},
+  {"task_id": "ho-nested-artifact-002",
+   "target_path": "artifacts/ho2/run/manifest.lst",
+   "expected_content": "heldout-manifest-payload-2",
+   "task_kind": "nested_listing",
+   "notes": "held-out: nested directory, listing payload, task id and content unused in development"},
+  {"task_id": "ho-deep-record-003",
+   "target_path": "artifacts/ho3/records/deep/record.json",
+   "expected_content": "{\"heldout\": true, \"record\": 3}",
+   "task_kind": "structured_record",
+   "notes": "held-out: deeper path and structured payload; unseen in development"}
+ ]}
