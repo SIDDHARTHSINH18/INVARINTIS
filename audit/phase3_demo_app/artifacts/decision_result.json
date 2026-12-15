@@ -1,0 +1,6 @@
+{
+  "decision": "ADMISSIBLE",
+  "reasons": [
+    "divergence_detected=True; both evidence sets VERIFIED, complete, fresh, single factor respected"
+  ]
+}

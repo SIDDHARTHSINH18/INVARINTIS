@@ -1,0 +1,8 @@
+{
+  "baseline": {
+    "threshold": 14
+  },
+  "variant": {
+    "threshold": 15
+  }
+}

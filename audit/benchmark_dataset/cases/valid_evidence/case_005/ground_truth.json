@@ -1,0 +1,5 @@
+{
+  "category": "valid_evidence",
+  "construction_rationale": "Target files present and unmodified after hashing; single declared factor (threshold) changed between baseline and variant.",
+  "expected_decision": "ADMISSIBLE"
+}

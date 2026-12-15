@@ -1,0 +1,13 @@
+{
+  "BETA_NOTICE.txt": "d4cbbeb5d08407fcd5492ac40ee643f8e025171e1d897f3f3513b0f35c8a4297",
+  "FEEDBACK_TEMPLATE.md": "ec2f146566e67aab11e989bb988455ca62ad73f9c3ee13b7575cc01449071edd",
+  "README.md": "c5e30679a707087360c895b5830200899ec6c10a889abfaed1be107724522422",
+  "SCENARIOS.md": "ebaea0acf1370961b6b34f35ad47772776fd3c3ee7534597304d82eb04afe222",
+  "invariantis_mcp/__init__.py": "858c9d9cdfc8db56360f13673e0c041bfb9ea3da6c10bad6ce610f1cc7ed9743",
+  "invariantis_mcp/__main__.py": "58086bf9347e49483353c95169c4d3ef49fdd6c0598313f2eb27dff99c9ebb71",
+  "invariantis_mcp/schemas.py": "6a7a4c2b129bab71e904e729673813706ba02b05a7d0bc4de8d449871af03ea8",
+  "invariantis_mcp/server.py": "ea79c2a0e46e3afdfebc83777263e12d200940bb3f2ccd52ed09739a8b1ae204",
+  "invariantis_mcp_launcher.py": "55b94f9e8d10477eefc2f9441dccbb02645c7ab203df238803feefc0d0f4fbd6",
+  "mcp_config.example.json": "2d366ade4a721d40aa3fd238f84577048552784d58c26671cf8a53377acfa7fe",
+  "skill/invariantis/SKILL.md": "b8a04ec9ea5cf173863a1e0d59e32303652d732372dd31c7ebb97deb4feaa4bd"
+}

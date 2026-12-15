@@ -1,0 +1,9 @@
+{
+  "changed_factors": [
+    "overdue_days"
+  ],
+  "divergence_detected": true,
+  "paired_run_consistent": true,
+  "reason": null,
+  "single_factor_respected": true
+}

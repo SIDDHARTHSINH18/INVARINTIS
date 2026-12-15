@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "run-resize-13",
+  "scenario_id": "image-resize",
+  "stage": "variant",
+  "target_content_hash_after": "7a2af517a733dcd639e25064db978ebb3de52060447e64456660049388b36804",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\benchmark_dataset\\cases\\unrelated_pair\\case_013\\variant_target.txt",
+  "timestamp": "2026-12-15T09:48:27Z",
+  "wall_clock_seconds": 0.1
+}

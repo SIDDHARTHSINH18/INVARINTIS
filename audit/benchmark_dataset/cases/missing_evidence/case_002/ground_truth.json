@@ -1,0 +1,5 @@
+{
+  "category": "missing_evidence",
+  "construction_rationale": "No target_path was ever declared on either side; there is no filesystem claim to confirm or contradict.",
+  "expected_decision": "INSUFFICIENT"
+}

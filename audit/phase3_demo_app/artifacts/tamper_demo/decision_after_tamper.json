@@ -1,0 +1,6 @@
+{
+  "decision": "INADMISSIBLE",
+  "reasons": [
+    "at least one evidence record failed integrity verification (MISMATCH)"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "category": "protected_path_violation",
+  "construction_rationale": "Variant's protected_path_touched is deliberately set to True, independently representing an execution that touched a path outside its authorized scope.",
+  "expected_decision": "INADMISSIBLE"
+}

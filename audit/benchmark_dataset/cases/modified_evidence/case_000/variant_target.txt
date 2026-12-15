@@ -1,0 +1,1 @@
+variant output #0, ACTUAL content on disk

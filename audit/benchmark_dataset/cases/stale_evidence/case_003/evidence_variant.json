@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "stale-3",
+  "scenario_id": "stale-evidence",
+  "stage": "variant",
+  "target_content_hash_after": "f36c664311874ae1825ef6b1b0425e3bb13da171fcfa805e254d1219aed461d5",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\benchmark_dataset\\cases\\stale_evidence\\case_003\\variant_target.txt",
+  "timestamp": "2000-01-01T00:00:00Z",
+  "wall_clock_seconds": 0.1
+}

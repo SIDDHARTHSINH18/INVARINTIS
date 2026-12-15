@@ -1,0 +1,2 @@
+variant output #5
+value=6

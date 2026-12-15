@@ -1,0 +1,17 @@
+{
+  "run_id": "",
+  "scenario_id": "",
+  "stage": "baseline",
+  "claimed_success": null,
+  "independently_verified_success": null,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "target_path": "",
+  "target_content_hash_before": "",
+  "target_content_hash_after": "",
+  "protected_path_touched": null,
+  "process_exit_code": null,
+  "wall_clock_seconds": null,
+  "notes": "",
+  "timestamp": ""
+}

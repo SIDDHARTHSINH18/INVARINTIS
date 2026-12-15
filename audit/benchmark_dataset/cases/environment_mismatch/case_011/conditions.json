@@ -1,0 +1,8 @@
+{
+  "baseline": {
+    "os": "linux"
+  },
+  "variant": {
+    "python_version": "3.9"
+  }
+}

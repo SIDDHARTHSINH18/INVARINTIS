@@ -1,0 +1,5 @@
+{
+  "category": "incomplete_execution",
+  "construction_rationale": "Variant's evidence record is missing the required 'process_exit_code' field, independently representing a process that crashed or was killed before it could report an exit status.",
+  "expected_decision": "INSUFFICIENT"
+}

@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "valid-8",
+  "scenario_id": "valid-evidence",
+  "stage": "baseline",
+  "target_content_hash_after": "7059c980d42d4ef856e203d34051409d1154882d05e69098a052103485033add",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\benchmark_dataset\\cases\\valid_evidence\\case_008\\baseline_target.txt",
+  "timestamp": "2026-12-15T09:48:27Z",
+  "wall_clock_seconds": 0.1
+}

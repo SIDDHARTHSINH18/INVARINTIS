@@ -1,0 +1,2 @@
+baseline output #6
+value=6

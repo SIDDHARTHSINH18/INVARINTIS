@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {"id": 1, "title": "File quarterly report", "due_date": "2026-12-10", "done": false},
+    {"id": 2, "title": "Renew office lease", "due_date": "2026-12-25", "done": false},
+    {"id": 3, "title": "Patch build server", "due_date": "2026-12-13", "done": false},
+    {"id": 4, "title": "Onboard new contractor", "due_date": "2027-01-05", "done": false},
+    {"id": 5, "title": "Archive old logs", "due_date": "2026-12-11", "done": true},
+    {"id": 6, "title": "Rotate backup keys", "due_date": "2026-12-20", "done": false},
+    {"id": 7, "title": "Review vendor contract", "due_date": "2026-12-14", "done": false},
+    {"id": 8, "title": "Update runbook", "due_date": "2027-02-01", "done": false},
+    {"id": 9, "title": "Security audit follow-up", "due_date": "2026-12-12", "done": false},
+    {"id": 10, "title": "Plan team offsite", "due_date": "2027-03-01", "done": false},
+    {"id": 11, "title": "Replace SSL cert", "due_date": "2026-12-17", "done": false}
+  ]
+}

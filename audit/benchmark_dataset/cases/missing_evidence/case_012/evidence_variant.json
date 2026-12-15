@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "missing-12",
+  "scenario_id": "missing-evidence",
+  "stage": "variant",
+  "target_content_hash_after": "",
+  "target_content_hash_before": "",
+  "target_path": "",
+  "timestamp": "2026-12-15T09:48:27Z",
+  "wall_clock_seconds": 0.1
+}

@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": null,
+  "protected_path_touched": null,
+  "run_id": "demo-run-1",
+  "scenario_id": "threshold-config-variant",
+  "stage": "variant",
+  "target_content_hash_after": "39e55e354fc2c8fe0198fa360a282032e65c5f477ae2807e41bd85de87284e7f",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\demo_project\\artifacts\\output_report.variant.txt",
+  "timestamp": "2026-12-12T08:00:11Z",
+  "wall_clock_seconds": null
+}

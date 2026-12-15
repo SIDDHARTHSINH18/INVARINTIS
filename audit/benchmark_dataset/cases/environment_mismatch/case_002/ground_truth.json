@@ -1,0 +1,5 @@
+{
+  "category": "environment_mismatch",
+  "construction_rationale": "Baseline declares {os: linux} and variant declares {python_version: 3.9} -- disjoint condition key sets, independently representing two environments that were never actually run under a single comparable factor.",
+  "expected_decision": "INADMISSIBLE"
+}

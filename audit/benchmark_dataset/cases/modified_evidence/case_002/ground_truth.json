@@ -1,0 +1,5 @@
+{
+  "category": "modified_evidence",
+  "construction_rationale": "The variant's recorded hash was computed from different content than what is actually on disk right now, independently simulating post-capture tampering: recorded hash is sha256('variant output #2, ORIGINAL content at capture time\\n') but the file on disk is sha256('variant output #2, ACTUAL content on disk\\n').",
+  "expected_decision": "INADMISSIBLE"
+}

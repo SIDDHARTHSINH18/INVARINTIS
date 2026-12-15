@@ -1,0 +1,13 @@
+{
+  "age_seconds": 8.026551961898804,
+  "complete": true,
+  "evidence_integrity": "VERIFIED",
+  "fresh": true,
+  "protected_path_touched": null,
+  "reason": null,
+  "recomputed_hash": "52d3dc8a3fff02932f014cea20b7f614670385c908a97c06bdc2c4e6d549865f",
+  "recorded_hash": "52d3dc8a3fff02932f014cea20b7f614670385c908a97c06bdc2c4e6d549865f",
+  "run_id": "phase3-demo-run-1",
+  "scenario_id": "overdue-threshold-variant",
+  "stage": "baseline"
+}

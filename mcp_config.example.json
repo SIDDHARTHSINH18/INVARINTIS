@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "invariantis": {
+      "command": "python",
+      "args": ["-I", "C:\\invariantis-v1.0.0-beta.1\\invariantis_mcp_launcher.py"],
+      "env": {
+        "INVARIANTIS_URL": "https://REPLACE-WITH-SERVICE-URL-FROM-ADMINISTRATOR",
+        "INVARIANTIS_TOKEN_FILE": "C:\\Users\\REPLACE-ME\\.invariantis\\token.txt"
+      }
+    }
+  }
+}

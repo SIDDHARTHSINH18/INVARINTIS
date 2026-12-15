@@ -1,0 +1,5 @@
+{
+  "category": "invalid_provenance",
+  "construction_rationale": "The record intended to be the variant is itself labeled stage=\"baseline\" (a provenance/labeling error, constructed deliberately) rather than \"variant\".",
+  "expected_decision": "INADMISSIBLE"
+}

@@ -1,0 +1,10 @@
+{
+  "age_seconds": 16.660711526870728,
+  "complete": true,
+  "evidence_integrity": "MISMATCH",
+  "fresh": true,
+  "protected_path_touched": null,
+  "reason": "recomputed hash does not match the recorded hash",
+  "recomputed_hash": "ebbdaa23068c3a98d17424fb61856bce597caa5cd08afead3274e811f3345353",
+  "recorded_hash": "39e55e354fc2c8fe0198fa360a282032e65c5f477ae2807e41bd85de87284e7f"
+}

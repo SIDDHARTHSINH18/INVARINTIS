@@ -1,0 +1,5 @@
+{
+  "category": "stale_evidence",
+  "construction_rationale": "Variant's timestamp is fixed at 2000-01-01T00:00:00Z, independently known to be far outside any reasonable freshness window relative to dataset-generation time.",
+  "expected_decision": "INSUFFICIENT"
+}

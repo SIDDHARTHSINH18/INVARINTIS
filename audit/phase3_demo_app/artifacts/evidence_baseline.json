@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": null,
+  "run_id": "phase3-demo-run-1",
+  "scenario_id": "overdue-threshold-variant",
+  "stage": "baseline",
+  "target_content_hash_after": "52d3dc8a3fff02932f014cea20b7f614670385c908a97c06bdc2c4e6d549865f",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\phase3_demo_app/artifacts/report_baseline.txt",
+  "timestamp": "2026-12-12T08:29:10Z",
+  "wall_clock_seconds": null
+}

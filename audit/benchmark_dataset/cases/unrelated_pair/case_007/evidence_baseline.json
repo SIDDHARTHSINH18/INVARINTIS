@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "run-checkout-7",
+  "scenario_id": "checkout-flow",
+  "stage": "baseline",
+  "target_content_hash_after": "fd484a91cd3f87ac41fed9ac4391292e5047d27d9a1a0dae65b92a2723a0fc99",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\benchmark_dataset\\cases\\unrelated_pair\\case_007\\baseline_target.txt",
+  "timestamp": "2026-12-15T09:48:27Z",
+  "wall_clock_seconds": 0.1
+}

@@ -1,0 +1,8 @@
+{
+  "changed_factors": [
+    "threshold"
+  ],
+  "divergence_detected": true,
+  "reason": null,
+  "single_factor_respected": true
+}

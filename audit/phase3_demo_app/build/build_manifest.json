@@ -1,0 +1,11 @@
+{
+  "built_at": "2026-12-12T08:28:55Z",
+  "compile_ok": true,
+  "source_files": {
+    "__init__.py": "fd13628188f1a8e5d504292681f7038c8d5c953d09b112794cc24281ee2bb6c5",
+    "cli.py": "d3ab0242803d93c31a397c7b80b626eec6c216de45792ee838e00dccf732566c",
+    "models.py": "f39995ae8d5212149ddc7a2b9a752ab8da8e06070c1563f20940b80c81049642",
+    "report.py": "099f0305e16b5fb6faa64561a104be54081099bf09ecee6b3ae6429659367032",
+    "storage.py": "02b1b2cbc26650372a4b078df9da46ad313df520a9168ebb231bff03e4b6f16a"
+  }
+}

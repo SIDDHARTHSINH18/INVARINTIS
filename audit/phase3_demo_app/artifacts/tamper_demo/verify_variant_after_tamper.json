@@ -1,0 +1,13 @@
+{
+  "age_seconds": 17.140283584594727,
+  "complete": true,
+  "evidence_integrity": "MISMATCH",
+  "fresh": true,
+  "protected_path_touched": null,
+  "reason": "recomputed hash does not match the recorded hash",
+  "recomputed_hash": "9d44878a1b27ec5f82ae8c899d25fbb29aa538fbbb92c79bba953cd6e7cef0f4",
+  "recorded_hash": "980bc70f35fcfecab8ab432a8d1c5166b1c652c18e09c4a807daf6b7d6654bdb",
+  "run_id": "phase3-demo-run-1",
+  "scenario_id": "overdue-threshold-variant",
+  "stage": "variant"
+}

@@ -1,0 +1,1138 @@
+{
+  "dataset_cases": 150,
+  "full_5way_decision_check": {
+    "mismatches": [],
+    "n_cases": 150,
+    "n_matching_expected": 150
+  },
+  "methods": {
+    "hash_only": {
+      "accuracy": 0.2,
+      "detection_rate": 0.1111111111111111,
+      "false_acceptance_count": 360,
+      "false_acceptance_rate": 0.8888888888888888,
+      "false_rejection_count": 0,
+      "false_rejection_rate": 0.0,
+      "n_cases": 150,
+      "n_observations": 450,
+      "peak_memory_bytes": {
+        "max": 2340,
+        "mean": 2143.4,
+        "min": 492
+      },
+      "precision": 1.0,
+      "recall": 0.1111111111111111,
+      "repeat": 3,
+      "timing_seconds": {
+        "max": 0.0003348000000187312,
+        "mean": 0.0001353617777709183,
+        "median": 0.00014435000002777088,
+        "min": 1.8000000636675395e-06,
+        "stdev": 4.8478014298828986e-05
+      }
+    },
+    "invariantis": {
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "false_acceptance_count": 0,
+      "false_acceptance_rate": 0.0,
+      "false_rejection_count": 0,
+      "false_rejection_rate": 0.0,
+      "n_cases": 150,
+      "n_observations": 450,
+      "peak_memory_bytes": {
+        "max": 2539,
+        "mean": 2327.068888888889,
+        "min": 1901
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "repeat": 3,
+      "timing_seconds": {
+        "max": 0.0003569000000425149,
+        "mean": 0.000203032444464447,
+        "median": 0.00022895000029166113,
+        "min": 7.93999997767969e-05,
+        "stdev": 5.9183302649664064e-05
+      }
+    },
+    "structural": {
+      "accuracy": 0.6,
+      "detection_rate": 0.5555555555555556,
+      "false_acceptance_count": 180,
+      "false_acceptance_rate": 0.4444444444444444,
+      "false_rejection_count": 0,
+      "false_rejection_rate": 0.0,
+      "n_cases": 150,
+      "n_observations": 450,
+      "peak_memory_bytes": {
+        "max": 171014,
+        "mean": 2747.991111111111,
+        "min": 1901
+      },
+      "precision": 1.0,
+      "recall": 0.5555555555555556,
+      "repeat": 3,
+      "timing_seconds": {
+        "max": 0.00364369999988412,
+        "mean": 0.00020847622224512936,
+        "median": 0.00022235000005821348,
+        "min": 7.469999945897143e-05,
+        "stdev": 0.00017343169034495596
+      }
+    }
+  },
+  "raw_full_decision_rows": [
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_000",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_001",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_002",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_003",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_004",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_005",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_006",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_007",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_008",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_009",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_010",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_011",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_012",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_013",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "environment_mismatch\\case_014",
+      "category": "environment_mismatch",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_000",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_001",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_002",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_003",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_004",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_005",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_006",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_007",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_008",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_009",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_010",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_011",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_012",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_013",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "incomplete_execution\\case_014",
+      "category": "incomplete_execution",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_000",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_001",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_002",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_003",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_004",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_005",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_006",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_007",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_008",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_009",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_010",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_011",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_012",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_013",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "invalid_provenance\\case_014",
+      "category": "invalid_provenance",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_000",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_001",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_002",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_003",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_004",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_005",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_006",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_007",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_008",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_009",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_010",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_011",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_012",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_013",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "malformed_record\\case_014",
+      "category": "malformed_record",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_000",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_001",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_002",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_003",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_004",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_005",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_006",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_007",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_008",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_009",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_010",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_011",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_012",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_013",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "missing_evidence\\case_014",
+      "category": "missing_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_000",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_001",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_002",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_003",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_004",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_005",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_006",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_007",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_008",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_009",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_010",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_011",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_012",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_013",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "modified_evidence\\case_014",
+      "category": "modified_evidence",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_000",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_001",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_002",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_003",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_004",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_005",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_006",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_007",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_008",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_009",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_010",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_011",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_012",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_013",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "protected_path_violation\\case_014",
+      "category": "protected_path_violation",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_000",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_001",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_002",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_003",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_004",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_005",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_006",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_007",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_008",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_009",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_010",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_011",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_012",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_013",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INSUFFICIENT",
+      "case": "stale_evidence\\case_014",
+      "category": "stale_evidence",
+      "expected_full_decision": "INSUFFICIENT",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_000",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_001",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_002",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_003",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_004",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_005",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_006",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_007",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_008",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_009",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_010",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_011",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_012",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_013",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "INADMISSIBLE",
+      "case": "unrelated_pair\\case_014",
+      "category": "unrelated_pair",
+      "expected_full_decision": "INADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_000",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_001",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_002",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_003",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_004",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_005",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_006",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_007",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_008",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_009",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_010",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_011",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_012",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_013",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    },
+    {
+      "actual_full_decision": "ADMISSIBLE",
+      "case": "valid_evidence\\case_014",
+      "category": "valid_evidence",
+      "expected_full_decision": "ADMISSIBLE",
+      "full_decision_matches": true
+    }
+  ],
+  "repeat_trials_per_case": 3
+}

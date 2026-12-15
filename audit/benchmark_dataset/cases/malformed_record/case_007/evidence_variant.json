@@ -1,0 +1,17 @@
+{
+  "claimed_success": true,
+  "evidence_integrity": "UNVERIFIED",
+  "execution_status": "NOT_TESTED",
+  "independently_verified_success": null,
+  "notes": "",
+  "process_exit_code": 0,
+  "protected_path_touched": false,
+  "run_id": "malformed-7",
+  "scenario_id": "malformed-record",
+  "stage": "variant",
+  "target_content_hash_after": "20b9bf43b1bf3efe6ca783aab38ffb81c459f0d7517b8753b723eda4f508b4f4",
+  "target_content_hash_before": "",
+  "target_path": "C:\\invariantis-v1.0.0-beta.1\\invariantis-v1.0.0-beta.1\\audit\\benchmark_dataset\\cases\\malformed_record\\case_007\\variant_target.txt",
+  "timestamp": 20261212080000,
+  "wall_clock_seconds": 0.1
+}

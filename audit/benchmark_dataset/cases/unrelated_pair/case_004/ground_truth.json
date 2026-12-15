@@ -1,0 +1,5 @@
+{
+  "category": "unrelated_pair",
+  "construction_rationale": "Baseline is from run_id=run-checkout / scenario checkout-flow; variant is from an entirely different run_id=run-resize / scenario image-resize -- two genuinely unrelated experiments, independently constructed with no shared origin.",
+  "expected_decision": "INADMISSIBLE"
+}

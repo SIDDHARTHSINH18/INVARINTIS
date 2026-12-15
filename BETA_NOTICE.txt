@@ -1,0 +1,25 @@
+INVARIANTIS 1.0.0-beta.1 - NOTICE
+
+Copyright (c) 2026 Siddharthsinh Vaghela
+
+This project (the skill at skill/invariantis/, the optional tools/ module, and the
+optional invariantis_mcp/ connector client) is open source under the MIT License — see
+LICENSE. Prior versions of this file described this as a private, restricted beta; that
+restriction is lifted as of this release.
+
+One part remains private: invariantis_mcp/ is a thin, optional client for a private
+MIRAGE reference service that this project's maintainer controls access to. The CLIENT
+code is open source and requires no credentials to read or modify. Connecting it to the
+live service still requires a personal access token issued by the maintainer — if you
+have one, do not share it or commit it anywhere; report a suspected leak immediately so
+it can be revoked. The skill itself (skill/invariantis/) and its optional tools/
+accelerator need no token and no connection to that service at all.
+
+The software is provided "AS IS", without warranty of any kind (see LICENSE). Results
+produced against the demo scenarios or the private reference service are simulated
+demonstrations, not certifications, and must not be relied on to decide whether any real
+system is reliable, compatible, or safe to release — see
+skill/invariantis/references/research-foundation.md for what the underlying methodology
+does and does not establish.
+
+"INVARIANTIS" is a provisional project name; trademark and domain clearance are pending.

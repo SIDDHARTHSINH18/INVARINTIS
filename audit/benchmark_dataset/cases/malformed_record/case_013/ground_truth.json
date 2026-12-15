@@ -1,0 +1,5 @@
+{
+  "category": "malformed_record",
+  "construction_rationale": "Variant's 'timestamp' field is present but has the wrong type (an integer instead of an ISO-8601 string), independently representing a corrupted or hand-edited record rather than a missing field.",
+  "expected_decision": "INSUFFICIENT"
+}

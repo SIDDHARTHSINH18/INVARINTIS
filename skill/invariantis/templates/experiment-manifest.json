@@ -1,0 +1,20 @@
+{
+  "scenario_id": "",
+  "task_id": "",
+  "target": "",
+  "acceptance_criteria": "",
+  "single_factor_varied": "",
+  "capabilities_used": [],
+  "baseline": {
+    "setup": "",
+    "command_or_action": ""
+  },
+  "variant": {
+    "perturbation": "",
+    "simulated": true,
+    "command_or_action": ""
+  },
+  "replay_attempted": false,
+  "sham_control_attempted": false,
+  "created_at": ""
+}
