@@ -400,6 +400,89 @@ def test_cli_stale_after_seconds_flag(tmp_path):
     assert json.loads(result.stdout)["fresh"] is True
 
 
+def test_declared_changes_matching_actual_diff_stays_single_factor_respected(tmp_path):
+    baseline = _record(tmp_path, "baseline")
+    variant = _record(tmp_path, "variant")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant(
+        {"timeout_seconds": 30}, {"timeout_seconds": 1}, bv, vv,
+        declared_changes=["timeout_seconds"],
+    )
+    assert cmp["single_factor_respected"] is True
+
+
+def test_declared_changes_missing_an_actual_diff_is_not_single_factor_respected(tmp_path):
+    baseline = _record(tmp_path, "baseline")
+    variant = _record(tmp_path, "variant")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant(
+        {"timeout_seconds": 30, "network": "up"}, {"timeout_seconds": 1, "network": "down"}, bv, vv,
+        declared_changes=["timeout_seconds"],
+    )
+    assert cmp["single_factor_respected"] is False
+    assert "network" in cmp["reason"]
+
+
+def test_compare_baseline_variant_without_declared_changes_is_unchanged(tmp_path):
+    """Backward compatibility: omitting declared_changes must behave exactly
+    as before (same inputs as test_baseline_variant_compared_with_divergence)."""
+    baseline = _record(tmp_path, "baseline", content=b"same")
+    variant = _record(tmp_path, "variant", content=b"different")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant(
+        {"timeout_seconds": 30}, {"timeout_seconds": 1}, bv, vv,
+    )
+    assert cmp["single_factor_respected"] is True
+    assert cmp["divergence_detected"] is True
+    out = decision.decide(baseline_verified=bv, variant_verified=vv, comparison=cmp)
+    assert out["decision"] == "ADMISSIBLE"
+
+
+def test_revise_decision_allowed_with_strictly_newer_timestamp(tmp_path):
+    baseline = _record(tmp_path, "baseline", content=b"same")
+    variant = _record(tmp_path, "variant", content=b"different")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant({"f": 1}, {"f": 2}, bv, vv)
+    previous = decision.decide(baseline_verified=bv, variant_verified=vv, comparison=cmp)
+    assert previous["decision"] == "ADMISSIBLE"
+    new_decision = {"decision": "BLOCKED", "reasons": ["dependency unavailable"]}
+    time.sleep(1.1)  # now_iso() is second-resolution; must land on a strictly later second
+    newer_timestamp = evidence.now_iso()
+    result = decision.revise_decision(previous, new_decision, newer_timestamp)
+    assert result["decision"] == "BLOCKED"
+
+
+def test_revise_decision_raises_when_timestamp_not_newer(tmp_path):
+    import pytest
+    baseline = _record(tmp_path, "baseline", content=b"same")
+    variant = _record(tmp_path, "variant", content=b"different")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant({"f": 1}, {"f": 2}, bv, vv)
+    previous = decision.decide(baseline_verified=bv, variant_verified=vv, comparison=cmp)
+    assert previous["decision"] == "ADMISSIBLE"
+    new_decision = {"decision": "BLOCKED", "reasons": ["dependency unavailable"]}
+    with pytest.raises(ValueError):
+        decision.revise_decision(previous, new_decision, previous["timestamp"])
+
+
+def test_revise_decision_allowed_when_decision_value_unchanged_regardless_of_timestamp(tmp_path):
+    baseline = _record(tmp_path, "baseline", content=b"same")
+    variant = _record(tmp_path, "variant", content=b"different")
+    bv = evidence.verify_evidence_record(baseline)
+    vv = evidence.verify_evidence_record(variant)
+    cmp = experiment.compare_baseline_variant({"f": 1}, {"f": 2}, bv, vv)
+    previous = decision.decide(baseline_verified=bv, variant_verified=vv, comparison=cmp)
+    assert previous["decision"] == "ADMISSIBLE"
+    same_decision = {"decision": "ADMISSIBLE", "reasons": ["confirmed again"]}
+    result = decision.revise_decision(previous, same_decision, "2000-01-01T00:00:00Z")  # older, but same verdict
+    assert result["decision"] == "ADMISSIBLE"
+
+
 def test_unrelated_runs_decision_has_no_duplicate_reasons(tmp_path):
     """Independent Phase 2 tester finding: paired_run_consistent=False and
     single_factor_respected=False shared the same reason string, so decide()

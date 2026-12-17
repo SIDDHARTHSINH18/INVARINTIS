@@ -67,6 +67,17 @@ detected tampering, not as softer "missing" evidence. Full rules:
 `references/verification-patterns.md`; the optional `tools/` module enforces all of this
 mechanically if you use it.
 
+## Variant precommitment and verdict tamper/staleness guard
+Before introducing the variant, write down the exact, specific change(s) you intend to
+make — a short list — *before* making them, not reconstructed afterward from what you
+happened to do. More than one listed change is a multi-factor experiment; label it as
+such, never silently call it single-factor to match a tidier result.
+Once `execution_status`/decision is recorded, never revise it to a different, more
+favorable value without re-running verification against new evidence. If new evidence
+does change the picture, append a corrected finding with its own timestamp and reasoning
+— never silently overwrite the prior verdict. (`tools/experiment.py` and
+`tools/decision.py` enforce both of these mechanically if you use `tools/`.)
+
 ## Adversarial verification and tool-response validation
 Independent verification (above) is the passive half; adversarial verification is
 active: before accepting a result, try at least one way the claim could be true on paper

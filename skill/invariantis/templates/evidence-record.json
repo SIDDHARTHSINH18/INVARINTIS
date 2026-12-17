@@ -5,6 +5,7 @@
   "claimed_success": null,
   "independently_verified_success": null,
   "evidence_integrity": "UNVERIFIED",
+  "verified_by": "unknown",
   "execution_status": "NOT_TESTED",
   "target_path": "",
   "target_content_hash_before": "",

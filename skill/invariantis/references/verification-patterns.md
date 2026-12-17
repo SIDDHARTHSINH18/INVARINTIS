@@ -37,6 +37,33 @@ independently rather than trusted from the agent's summary.
 task claims to have changed; never run this against a real production database without
 explicit user approval first.
 
+## Self-verification conflict of interest
+Same-context re-checking — the agent that performed the task immediately inspecting its
+own output in the same reasoning/tool-call stream, from the same session state — is weaker
+evidence than a separate process or agent checking. The checker inherits the same blind
+spots as the doer (a misread file path, a wrong assumption about what "success" means, a
+skipped edge case) and has an incentive, even unintentionally, to read ambiguous evidence
+charitably toward its own prior claim. This is a conflict of interest, not a formality to
+wave away by having "done" independent verification.
+
+What a host agent can do, closer to real independence, within one session, roughly
+best to minimum:
+- Dispatch a separate subagent for the verification step, if the host supports subagents —
+  one that receives only the claim and the evidence locations, not the doer's reasoning
+  trace.
+- Failing that, perform the verification as a distinct, later tool-call sequence rather
+  than inline with the claim — a fresh read of the file/process/API state, not a reuse of
+  output already sitting in context from the action that produced it.
+- At minimum, re-fetch the evidence (re-read the file, re-run the query, re-check the exit
+  code) rather than trusting a value already in context, even if no new tool call is
+  strictly required to display it.
+
+Whichever level is actually achieved, disclose it in the report — e.g. "verified by the
+same agent/session, no separate check was available" — rather than marking the result
+`VERIFIED` and treating same-context re-checking as equivalent to independent verification.
+This limitation is itself a finding, not something to silently resolve by asserting the
+check passed.
+
 ## The core discipline
 > Agent says: "I successfully created report.txt."
 > You check: does `report.txt` exist at the expected path, with the expected content,

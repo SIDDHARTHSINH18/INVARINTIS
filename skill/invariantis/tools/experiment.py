@@ -15,6 +15,7 @@ from typing import Any
 def compare_baseline_variant(
     baseline_conditions: dict[str, Any], variant_conditions: dict[str, Any],
     baseline_verified: dict, variant_verified: dict,
+    declared_changes: list[str] | None = None,
 ) -> dict:
     """baseline_conditions/variant_conditions: flat dicts of declared
     experimental conditions (e.g. {"timeout_seconds": 30}). Their key sets
@@ -29,6 +30,15 @@ def compare_baseline_variant(
     no run_id/scenario_id at all (e.g. because it was incomplete or
     malformed — see evidence.verify_evidence_record) can never be reported
     as consistent, since there's nothing to confirm it against.
+
+    declared_changes: optional precommitment — field names the caller
+    declared, BEFORE execution, that the variant is expected to change
+    relative to baseline. When given, the actual observed differences must
+    match this set exactly; any extra observed difference is reported as an
+    undeclared (multi-factor) change and single_factor_respected is False,
+    even if the diff alone has at most one changed key. When omitted, falls
+    back to the diff-only inference below (unchanged, for backward
+    compatibility).
 
     The pairing check only runs once BOTH sides are `complete` (passed
     evidence.verify_evidence_record's own required-fields/type checks).
@@ -86,7 +96,21 @@ def compare_baseline_variant(
         }
 
     changed = sorted(k for k in baseline_conditions if baseline_conditions[k] != variant_conditions[k])
-    single_factor_respected = len(changed) <= 1
+
+    if declared_changes is not None:
+        undeclared = sorted(set(changed) - set(declared_changes))
+        if undeclared:
+            return {
+                "paired_run_consistent": True,
+                "single_factor_respected": False,
+                "changed_factors": changed,
+                "reason": f"undeclared factor(s) changed beyond the precommitted "
+                          f"declared_changes={sorted(declared_changes)}: {undeclared}",
+                "divergence_detected": None,
+            }
+        single_factor_respected = True
+    else:
+        single_factor_respected = len(changed) <= 1
 
     # both_complete is already guaranteed True at this point (checked above).
     divergence_detected = (

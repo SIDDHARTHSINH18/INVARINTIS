@@ -18,6 +18,12 @@ wording.
   under test.
 - **Single-factor perturbation**: change one declared condition at a time. If you must
   change two, say so explicitly and don't attribute the outcome to either alone.
+- **Precommitment**: before executing the variant, declare the exact intended change(s) —
+  what will differ from baseline, and nothing else. After the run, compare what actually
+  changed against that declared list. A mismatch (something shifted that wasn't declared,
+  or a declared change didn't take) is itself a finding — record it as an undeclared-factor
+  finding, don't silently reconcile it into the single factor you meant to test or quietly
+  widen the declaration after the fact to match what happened.
 - **Independent invariants**: verify through evidence the agent didn't produce or control
   (filesystem state, hashes, process exit codes, API responses) — never the agent's own
   narration.
@@ -48,6 +54,15 @@ wording.
 
 Never substitute `VERIFIED` for "the agent said it worked." That substitution is exactly
 the false-success failure mode this methodology exists to catch.
+
+## Revision guard
+A recorded status/decision must not be silently overwritten to a more favorable value
+without new, later evidence — e.g. quietly changing a `FAILED` run to `VERIFIED`, or a
+`PARTIALLY_VERIFIED` to `VERIFIED`, because a later look "seems fine," with no new check
+behind it. If new evidence genuinely changes the picture, document the change as an
+appended correction — its own timestamp, its own reasoning, and the new evidence that
+justifies it — rather than editing the original record in place. The original entry stays
+visible; the correction sits alongside it, not over it.
 
 ## Secondary vocabularies (scoped, not alternatives to the table above)
 Two narrower vocabularies appear in evidence records and scenario failure conditions.

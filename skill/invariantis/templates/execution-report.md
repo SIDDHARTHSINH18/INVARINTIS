@@ -14,6 +14,9 @@
 - Capabilities available: <list from references/verification-patterns.md>
 - Relevant permissions: <...>
 - Test configuration: <...>
+- Declared single-factor change(s) (stated before execution): <...>
+- Observed differences (after execution): <...>
+- Verification performed by: <same agent/context that made the claim | separate agent | unknown>
 
 ## Test Results
 | Scenario ID | Baseline result | Variant result | Independent verification | Execution status | Evidence reference |
