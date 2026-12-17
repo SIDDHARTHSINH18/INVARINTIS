@@ -95,6 +95,20 @@ what its other evidence shows — record it and classify the run `FAILED` (or, v
 - If you must stop partway, say which stages completed, which didn't, and why, rather
   than presenting a partial run as a full one.
 
+## Self-verification conflict of interest and aggregate status
+"Independent verification" means checking real state instead of trusting a claim — it
+does *not* mean the checking is free of bias just because you did it. If the same
+context that made or executed the claim is also the one verifying it, say so in the
+report as a disclosed limitation (weaker evidence than a separate process/agent would
+give), and prefer a fresh context or a separate agent for verification when the host
+supports one — don't silently treat same-context re-checking as equivalent to
+independent review.
+
+When a run has multiple stages, the **overall status reported to the user is the worst
+of its parts**, never the best: one `NOT_TESTED`/`BLOCKED`/`FAILED` stage means the
+overall result is not `VERIFIED`, even if every other stage looked clean. Never let an
+upbeat summary bury a stage that didn't run.
+
 ## Reproducibility
 Where feasible, pin anything time- or environment-dependent (a fixed "now," a fixed
 input fixture) so re-running verification on the *same* evidence reaches the *same*
